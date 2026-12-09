@@ -390,32 +390,17 @@
         </div>
       </div>
 
-      <!-- Scroll Indicator -->
-      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
-        <div class="scroll-mouse" aria-hidden="true">
-          <div class="scroll-wheel"></div>
-        </div>
-        <span class="scroll-label">SCROLL_DOWN</span>
-        <span class="scroll-arrow" aria-hidden="true">↓</span>
-      </a>
-    </section>
-
     <!-- ================= ABOUT SECTION ================= -->
     <section class="section about-section" id="about" aria-labelledby="aboutHeading">
       <div class="container">
         <div class="section-header">
           <div class="section-eyebrow">
             <span class="eyebrow-code">// 01 — about</span>
-            <span class="eyebrow-api">GET /profile/overview</span>
           </div>
           <h2 class="section-title" id="aboutHeading">
             From Interface to Database, End to End
           </h2>
-          <p class="section-subtitle">
-            Building complete web applications - responsive React interfaces,
-            secure REST APIs and well-modeled databases - with clean structure
-            and developer taste.
-          </p>
+         
         </div>
 
         <!-- Three About Cards with Cursor Spotlight Border -->
@@ -517,7 +502,7 @@
 
           <div class="stat-item">
             <div class="stat-number-wrap">
-              <span class="stat-number" data-target="3" data-suffix="+">0</span>
+              <span class="stat-number" data-target="5" data-suffix="+">0</span>
             </div>
             <span class="stat-label">Years of Study</span>
             <span class="stat-sub">Parul University (Diploma + B.Tech)</span>
@@ -532,14 +517,11 @@
         <div class="section-header">
           <div class="section-eyebrow">
             <span class="eyebrow-code">// 02 — stack</span>
-            <span class="eyebrow-api">GET /api/v1/stack</span>
           </div>
           <h2 class="section-title" id="skillsHeading">
             Engineered Technology Stack
           </h2>
           <p class="section-subtitle">
-            Every tool, framework, and language in my active workflow —
-            exactly grouped by architectural domain.
           </p>
         </div>
 
@@ -552,12 +534,7 @@
                 <span class="bento-code">// domain.01</span>
                 <h3 class="bento-title">Languages</h3>
               </div>
-              <span class="bento-pill">5 Technologies</span>
             </div>
-            <p class="bento-desc">
-              Core programming foundations for system scripting, queries and
-              markup.
-            </p>
             <div class="badge-cluster">
               <div class="tech-badge" style="--brand-bg: #f7df1e; --brand-text: #07090d" data-tech="JavaScript">
                 <span class="tech-badge-icon"><svg class="tech-icon" .strip() viewBox="0 0 24 24" fill="currentColor"
@@ -611,12 +588,7 @@
                 <span class="bento-code">// domain.02</span>
                 <h3 class="bento-title">Frontend</h3>
               </div>
-              <span class="bento-pill">5 Technologies</span>
             </div>
-            <p class="bento-desc">
-              Component-driven interfaces, client-side state management and
-              responsive styling.
-            </p>
             <div class="badge-cluster">
               <div class="tech-badge" style="--brand-bg: #61dafb; --brand-text: #07090d" data-tech="React">
                 <span class="tech-badge-icon"><svg class="tech-icon" .strip() viewBox="0 0 24 24" fill="currentColor"
@@ -668,12 +640,7 @@
                 <span class="bento-code">// domain.03</span>
                 <h3 class="bento-title">Backend &amp; APIs</h3>
               </div>
-              <span class="bento-pill">6 Technologies</span>
             </div>
-            <p class="bento-desc">
-              REST APIs, token auth, role-based access control and real-time
-              communication.
-            </p>
             <div class="badge-cluster">
               <div class="tech-badge" style="--brand-bg: #339933; --brand-text: #ffffff" data-tech="Node.js">
                 <span class="tech-badge-icon"><svg class="tech-icon" .strip() viewBox="0 0 24 24" fill="currentColor"
@@ -737,11 +704,7 @@
                 <span class="bento-code">// domain.04</span>
                 <h3 class="bento-title">Databases</h3>
               </div>
-              <span class="bento-pill">4 Technologies</span>
             </div>
-            <p class="bento-desc">
-              Relational &amp; document persistence, indexing and schemas.
-            </p>
             <div class="badge-cluster">
               <div class="tech-badge" style="--brand-bg: #47a248; --brand-text: #ffffff" data-tech="MongoDB">
                 <span class="tech-badge-icon"><svg class="tech-icon" .strip() viewBox="0 0 24 24" fill="currentColor"
@@ -785,11 +748,7 @@
                 <span class="bento-code">// domain.05</span>
                 <h3 class="bento-title">Tools &amp; Platforms</h3>
               </div>
-              <span class="bento-pill">6 Technologies</span>
             </div>
-            <p class="bento-desc">
-              Version control, API test suites, and cloud deployment targets.
-            </p>
             <div class="badge-cluster">
               <div class="tech-badge" style="--brand-bg: #f05032; --brand-text: #ffffff" data-tech="Git">
                 <span class="tech-badge-icon"><svg class="tech-icon" .strip() viewBox="0 0 24 24" fill="currentColor"
@@ -894,7 +853,6 @@
         <div class="section-header">
           <div class="section-eyebrow">
             <span class="eyebrow-code">// 03 — projects</span>
-            <span class="eyebrow-api">GET /api/v1/projects</span>
           </div>
           <h2 class="section-title" id="projectsHeading">
             Featured Production Projects
@@ -1221,7 +1179,6 @@ res.status(<span class="c-n">200</span>).json({ success: <span class="c-k">true<
         <div class="section-header">
           <div class="section-eyebrow">
             <span class="eyebrow-code">// 04 — education</span>
-            <span class="eyebrow-api">GET /academic/credentials</span>
           </div>
           <h2 class="section-title" id="educationHeading">
             Academic Background
@@ -1304,16 +1261,10 @@ res.status(<span class="c-n">200</span>).json({ success: <span class="c-k">true<
         <div class="section-header">
           <div class="section-eyebrow">
             <span class="eyebrow-code">// 05 — contact</span>
-            <span class="eyebrow-api">POST /api/v1/inbox</span>
           </div>
           <h2 class="section-title" id="contactHeading">
             Let's Build Something Amazing Together.
           </h2>
-          <p class="section-subtitle">
-            Seeking a Full-Stack Developer role where I can build and ship
-            production-grade web applications across the frontend, backend and
-            database. Open to collaborations and open-source.
-          </p>
         </div>
 
         <div class="contact-grid">
